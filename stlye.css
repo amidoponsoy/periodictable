@@ -1,0 +1,214 @@
+/* ===== Base ===== */
+th{
+    border: 1px solid black;
+    padding: 1px;
+    font-weight: bold;
+    width: 72px;
+    height: 75px;
+}
+
+body{
+    background-color: rgb(76, 67, 88);
+}
+
+h1{
+    color: rgb(184, 184, 238);
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+
+p.subtitle{
+    color: rgb(184, 184, 238);
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+/* ===== Big Hydrogen card at the top ===== */
+table.headelement{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 380px;
+    height: 380px;
+}
+
+tr.headtr{
+    background-color: blueviolet;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+th.headth{
+    text-align: left;
+    width: 72px;
+}
+
+small.smallth{
+    font-size: 20px;
+}
+
+center.centerth{
+    font-weight: bold;
+    font-size: 50px;
+}
+
+p.pth{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+p.pthn{
+    text-align: center;
+}
+
+small.smallthf{
+    font-size: 20px;
+}
+
+/* ===== Rows ===== */
+/* Row A (Hydrogen / Helium) */
+tr.A{
+    background-color: darkviolet;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+th.A1{
+    text-align: left;
+    width: 10px;
+}
+
+/* Rows B to G (the first cell of each row is an alkali metal, so the row is crimson) */
+tr.alkali{
+    background-color: crimson;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: white;
+}
+
+/* ===== Element cells ===== */
+th.elem{
+    text-align: left;
+}
+
+th.w10{
+    width: 10px;
+}
+
+th.w70{
+    width: 70px;
+}
+
+th.wrap{
+    overflow-wrap: anywhere;
+}
+
+th.hidden{
+    visibility: hidden;
+}
+
+small.A1S{
+    font-size: 10px;
+}
+
+center.A1C{
+    font-weight: bold;
+}
+
+/* ===== Category colors (used by the cells AND the legend) ===== */
+.hydrogen{
+    background-color: blueviolet;
+}
+
+.alkali{
+    background-color: crimson;
+}
+
+.alkaline-earth{
+    background-color: brown;
+}
+
+.transition-metal{
+    background-color: rgb(18, 140, 99);
+}
+
+.post-transition{
+    background-color: orangered;
+}
+
+.metalloid{
+    background-color: palegreen;
+}
+
+.nonmetal{
+    background-color: violet;
+}
+
+.halogen{
+    background-color: wheat;
+}
+
+.noble-gas{
+    background-color: yellowgreen;
+}
+
+.lanthanide{
+    background-color: gold;
+}
+
+.actinide{
+    background-color: skyblue;
+}
+
+/* ===== LANTHANIDES / ACTINIDES labels ===== */
+th.series-label{
+    background-color: rgb(76, 67, 88);
+    color: rgb(184, 184, 238);
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: none;
+}
+
+/* ===== Legend ===== */
+table.legend{
+    background-color:rgb(141, 122, 167);
+    margin-top: 30px;
+    border-collapse: separate;
+    border-spacing: 6px;
+    border-radius: 5px;
+    border: 3px solid rgb(71, 30, 129);
+}
+
+table.legend caption{
+    color: rgb(184, 184, 238);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    padding-bottom: 6px;
+}
+
+table.legend td.swatch{
+    width: 36px;
+    height: 28px;
+    border: 1px solid black;
+}
+
+table.legend td.legend-text{
+    padding-right: 16px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+p.credit{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: white;
+}
